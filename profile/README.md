@@ -26,6 +26,7 @@
 
 **Recent changes**
 
+- `2026-12-03` **OutpostEvents** — Two new train crash variants: a military train with armoured vehicles and ammo crates, and a construction train with planks, nails, barrels and chests
 - `2026-12-03` **OutpostEvents** — Wreckage and train cars now settle onto slopes and embankments instead of hanging in the air; announcement texts no longer break phrases across lines.
 - `2026-12-03` **OutpostEvents** — Advance warnings: the plane crash and airdrop are announced 5 minutes ahead, the horde 10 minutes ahead. New event: a freight train derails on a real railway — burning wagons, spilled cargo and a crate.
 - `2026-12-03` **OutpostEvents** — Event announcements styled as an intercepted radio transmission: the message types out on screen with a live bearing to the event.
@@ -63,6 +64,7 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 **Последние изменения**
 
+- `2026-12-03` **OutpostEvents** — Два новых вида крушения поезда: воинский эшелон с бронетехникой и ящиками патронов и состав со стройматериалами — доски, гвозди, бочки и сундуки
 - `2026-12-03` **OutpostEvents** — Обломки и вагоны теперь ложатся на склоны и насыпи, а не висят в воздухе; тексты объявлений больше не разрывают фразы при переносе.
 - `2026-12-03` **OutpostEvents** — Предупреждения заранее: о крушении самолёта и аирдропе — за 5 минут, об орде — за 10. Новое событие: крушение товарного поезда на настоящей железной дороге — горящие вагоны, рассыпанный груз и ящик.
 - `2026-12-03` **OutpostEvents** — Объявления о событиях в стиле радиоперехвата: сообщение печатается на экране, с живым пеленгом до события.

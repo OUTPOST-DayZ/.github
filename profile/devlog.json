@@ -44,6 +44,12 @@
       "mod": "OutpostEvents",
       "en": "Wreckage and train cars now settle onto slopes and embankments instead of hanging in the air; announcement texts no longer break phrases across lines.",
       "ru": "Обломки и вагоны теперь ложатся на склоны и насыпи, а не висят в воздухе; тексты объявлений больше не разрывают фразы при переносе."
+    },
+    {
+      "date": "2026-12-03",
+      "mod": "OutpostEvents",
+      "en": "Two new train crash variants: a military train with armoured vehicles and ammo crates, and a construction train with planks, nails, barrels and chests",
+      "ru": "Два новых вида крушения поезда: воинский эшелон с бронетехникой и ящиками патронов и состав со стройматериалами — доски, гвозди, бочки и сундуки"
     }
   ]
 }
