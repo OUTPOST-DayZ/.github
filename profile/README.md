@@ -26,6 +26,7 @@
 
 **Recent changes**
 
+- `2026-12-03` **OutpostEvents** — Advance warnings: the plane crash and airdrop are announced 5 minutes ahead, the horde 10 minutes ahead. New event: a freight train derails on a real railway — burning wagons, spilled cargo and a crate.
 - `2026-12-03` **OutpostEvents** — Event announcements styled as an intercepted radio transmission: the message types out on screen with a live bearing to the event.
 - `2026-12-03` **OutpostEvents** — In-game testing: start announcements now say where the event is ("Area: ~1.2 km north of Gvozdno"), the falling plane flies nose first. Mod page with all settings is on the wiki.
 - `2026-12-03` **OutpostEvents** — All six events now run end to end in an in-game test session: plane crash with mid-air explosions, airdrop, supply drop, heli crash site, horde and gas attack. Fixed two game crashes found during testing.
@@ -61,6 +62,7 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 **Последние изменения**
 
+- `2026-12-03` **OutpostEvents** — Предупреждения заранее: о крушении самолёта и аирдропе — за 5 минут, об орде — за 10. Новое событие: крушение товарного поезда на настоящей железной дороге — горящие вагоны, рассыпанный груз и ящик.
 - `2026-12-03` **OutpostEvents** — Объявления о событиях в стиле радиоперехвата: сообщение печатается на экране, с живым пеленгом до события.
 - `2026-12-03` **OutpostEvents** — Тесты в игре: объявления о начале события говорят, где оно («Район: ~1.2 км к северу от Гвоздно»), падающий самолёт летит носом вперёд. Страница мода со всеми настройками — в вики.
 - `2026-12-03` **OutpostEvents** — Все шесть событий проходят полный цикл в тестовой игровой сессии: крушение самолёта со взрывами в воздухе, аирдроп, ящик снабжения, место крушения вертолёта, орда и газовая атака. Исправлены два вылета игры, найденные при тестах.

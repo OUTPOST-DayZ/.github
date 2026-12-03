@@ -32,6 +32,12 @@
       "mod": "OutpostEvents",
       "en": "Event announcements styled as an intercepted radio transmission: the message types out on screen with a live bearing to the event.",
       "ru": "Объявления о событиях в стиле радиоперехвата: сообщение печатается на экране, с живым пеленгом до события."
+    },
+    {
+      "date": "2026-12-03",
+      "mod": "OutpostEvents",
+      "en": "Advance warnings: the plane crash and airdrop are announced 5 minutes ahead, the horde 10 minutes ahead. New event: a freight train derails on a real railway — burning wagons, spilled cargo and a crate.",
+      "ru": "Предупреждения заранее: о крушении самолёта и аирдропе — за 5 минут, об орде — за 10. Новое событие: крушение товарного поезда на настоящей железной дороге — горящие вагоны, рассыпанный груз и ящик."
     }
   ]
 }
