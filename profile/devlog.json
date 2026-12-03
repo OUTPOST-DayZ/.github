@@ -1,10 +1,11 @@
 {
   "mods": {
     "OutpostEvents": {
-      "status": "in-development",
+      "status": "testing",
       "about_en": "Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks.",
       "about_ru": "Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки.",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "wiki": "https://outpost-dayz.github.io/wiki/mods/outpostevents/"
     }
   },
   "entries": [
@@ -19,6 +20,12 @@
       "mod": "OutpostEvents",
       "en": "All six events now run end to end in an in-game test session: plane crash with mid-air explosions, airdrop, supply drop, heli crash site, horde and gas attack. Fixed two game crashes found during testing.",
       "ru": "Все шесть событий проходят полный цикл в тестовой игровой сессии: крушение самолёта со взрывами в воздухе, аирдроп, ящик снабжения, место крушения вертолёта, орда и газовая атака. Исправлены два вылета игры, найденные при тестах."
+    },
+    {
+      "date": "2026-12-03",
+      "mod": "OutpostEvents",
+      "en": "In-game testing: start announcements now say where the event is (\"Area: ~1.2 km north of Gvozdno\"), the falling plane flies nose first. Mod page with all settings is on the wiki.",
+      "ru": "Тесты в игре: объявления о начале события говорят, где оно («Район: ~1.2 км к северу от Гвоздно»), падающий самолёт летит носом вперёд. Страница мода со всеми настройками — в вики."
     }
   ]
 }

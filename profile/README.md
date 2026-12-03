@@ -22,10 +22,11 @@
 
 | Mod | Status | What it is | Updated |
 |---|---|---|---|
-| **OutpostEvents** | 🚧 In development | Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks. | 2026-12-03 |
+| [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Testing | Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks. | 2026-12-03 |
 
 **Recent changes**
 
+- `2026-12-03` **OutpostEvents** — In-game testing: start announcements now say where the event is ("Area: ~1.2 km north of Gvozdno"), the falling plane flies nose first. Mod page with all settings is on the wiki.
 - `2026-12-03` **OutpostEvents** — All six events now run end to end in an in-game test session: plane crash with mid-air explosions, airdrop, supply drop, heli crash site, horde and gas attack. Fixed two game crashes found during testing.
 - `2026-12-03` **OutpostEvents** — Development started: event scheduler, server config and loot tables; a cargo plane visibly dives and explodes on impact, airdrop crates fall with red smoke; crash sites, hordes with a reward crate and gas attacks.
 <!-- DEVLOG:EN:END -->
@@ -55,10 +56,11 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 | Мод | Статус | Что это | Обновлён |
 |---|---|---|---|
-| **OutpostEvents** | 🚧 В разработке | Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки. | 2026-12-03 |
+| [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Тестирование | Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки. | 2026-12-03 |
 
 **Последние изменения**
 
+- `2026-12-03` **OutpostEvents** — Тесты в игре: объявления о начале события говорят, где оно («Район: ~1.2 км к северу от Гвоздно»), падающий самолёт летит носом вперёд. Страница мода со всеми настройками — в вики.
 - `2026-12-03` **OutpostEvents** — Все шесть событий проходят полный цикл в тестовой игровой сессии: крушение самолёта со взрывами в воздухе, аирдроп, ящик снабжения, место крушения вертолёта, орда и газовая атака. Исправлены два вылета игры, найденные при тестах.
 - `2026-12-03` **OutpostEvents** — Начата разработка: планировщик событий, серверный конфиг и таблицы лута; грузовой самолёт видно падает и взрывается при ударе, ящики аирдропа спускаются с красным дымом; места крушения, орды с наградой и газовые атаки.
 <!-- DEVLOG:RU:END -->
