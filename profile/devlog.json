@@ -1,0 +1,18 @@
+{
+  "mods": {
+    "OutpostEvents": {
+      "status": "in-development",
+      "about_en": "Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks.",
+      "about_ru": "Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки.",
+      "updated": "2026-12-03"
+    }
+  },
+  "entries": [
+    {
+      "date": "2026-12-03",
+      "mod": "OutpostEvents",
+      "en": "Development started: event scheduler, server config and loot tables; a cargo plane visibly dives and explodes on impact, airdrop crates fall with red smoke; crash sites, hordes with a reward crate and gas attacks.",
+      "ru": "Начата разработка: планировщик событий, серверный конфиг и таблицы лута; грузовой самолёт видно падает и взрывается при ударе, ящики аирдропа спускаются с красным дымом; места крушения, орды с наградой и газовые атаки."
+    }
+  ]
+}

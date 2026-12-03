@@ -17,6 +17,18 @@
 | 🎒 **Gear** | Backpacks, vests and clothing with custom models and ready `types.xml` entries |
 | 🛠 **Turnkey servers** | Every mod plus tuned economy, loot tables and spawns, installed for you |
 
+<!-- DEVLOG:EN:START -->
+### 🚧 In development
+
+| Mod | Status | What it is | Updated |
+|---|---|---|---|
+| **OutpostEvents** | 🚧 In development | Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks. | 2026-12-03 |
+
+**Recent changes**
+
+- `2026-12-03` **OutpostEvents** — Development started: event scheduler, server config and loot tables; a cargo plane visibly dives and explodes on impact, airdrop crates fall with red smoke; crash sites, hordes with a reward crate and gas attacks.
+<!-- DEVLOG:EN:END -->
+
 ### How to get a mod
 
 1. Pick a mod at **[outpostmods.com](https://outpostmods.com)**.
@@ -36,6 +48,18 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 - 🎯 **Квесты и NPC** — зачистки, поиск и доставка; награды и цепочки в обычном JSON
 - 🎒 **Снаряжение** — рюкзаки, разгрузки и одежда со своими моделями и готовыми записями `types.xml`
 - 🛠 **Сервер под ключ** — все моды, настроенная экономика, лут и спавны, установим сами
+
+<!-- DEVLOG:RU:START -->
+#### 🚧 В разработке
+
+| Мод | Статус | Что это | Обновлён |
+|---|---|---|---|
+| **OutpostEvents** | 🚧 В разработке | Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки. | 2026-12-03 |
+
+**Последние изменения**
+
+- `2026-12-03` **OutpostEvents** — Начата разработка: планировщик событий, серверный конфиг и таблицы лута; грузовой самолёт видно падает и взрывается при ударе, ящики аирдропа спускаются с красным дымом; места крушения, орды с наградой и газовые атаки.
+<!-- DEVLOG:RU:END -->
 
 **Как купить:** выберите мод на **[outpostmods.com](https://outpostmods.com)**, оплатите **USDT или TON** из Кошелька в Telegram или любого TON-кошелька, без карт и регистрации. Ссылки на скачивание открываются сразу после подтверждения оплаты в блокчейне.
 
