@@ -26,6 +26,7 @@
 
 **Recent changes**
 
+- `2026-12-03` **OutpostEvents** — Wreckage and train cars now settle onto slopes and embankments instead of hanging in the air; announcement texts no longer break phrases across lines.
 - `2026-12-03` **OutpostEvents** — Advance warnings: the plane crash and airdrop are announced 5 minutes ahead, the horde 10 minutes ahead. New event: a freight train derails on a real railway — burning wagons, spilled cargo and a crate.
 - `2026-12-03` **OutpostEvents** — Event announcements styled as an intercepted radio transmission: the message types out on screen with a live bearing to the event.
 - `2026-12-03` **OutpostEvents** — In-game testing: start announcements now say where the event is ("Area: ~1.2 km north of Gvozdno"), the falling plane flies nose first. Mod page with all settings is on the wiki.
@@ -62,6 +63,7 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 **Последние изменения**
 
+- `2026-12-03` **OutpostEvents** — Обломки и вагоны теперь ложатся на склоны и насыпи, а не висят в воздухе; тексты объявлений больше не разрывают фразы при переносе.
 - `2026-12-03` **OutpostEvents** — Предупреждения заранее: о крушении самолёта и аирдропе — за 5 минут, об орде — за 10. Новое событие: крушение товарного поезда на настоящей железной дороге — горящие вагоны, рассыпанный груз и ящик.
 - `2026-12-03` **OutpostEvents** — Объявления о событиях в стиле радиоперехвата: сообщение печатается на экране, с живым пеленгом до события.
 - `2026-12-03` **OutpostEvents** — Тесты в игре: объявления о начале события говорят, где оно («Район: ~1.2 км к северу от Гвоздно»), падающий самолёт летит носом вперёд. Страница мода со всеми настройками — в вики.

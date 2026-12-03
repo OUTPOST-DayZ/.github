@@ -38,6 +38,12 @@
       "mod": "OutpostEvents",
       "en": "Advance warnings: the plane crash and airdrop are announced 5 minutes ahead, the horde 10 minutes ahead. New event: a freight train derails on a real railway — burning wagons, spilled cargo and a crate.",
       "ru": "Предупреждения заранее: о крушении самолёта и аирдропе — за 5 минут, об орде — за 10. Новое событие: крушение товарного поезда на настоящей железной дороге — горящие вагоны, рассыпанный груз и ящик."
+    },
+    {
+      "date": "2026-12-03",
+      "mod": "OutpostEvents",
+      "en": "Wreckage and train cars now settle onto slopes and embankments instead of hanging in the air; announcement texts no longer break phrases across lines.",
+      "ru": "Обломки и вагоны теперь ложатся на склоны и насыпи, а не висят в воздухе; тексты объявлений больше не разрывают фразы при переносе."
     }
   ]
 }
