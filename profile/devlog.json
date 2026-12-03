@@ -50,6 +50,12 @@
       "mod": "OutpostEvents",
       "en": "Two new train crash variants: a military train with armoured vehicles and ammo crates, and a construction train with planks, nails, barrels and chests",
       "ru": "Два новых вида крушения поезда: воинский эшелон с бронетехникой и ящиками патронов и состав со стройматериалами — доски, гвозди, бочки и сундуки"
+    },
+    {
+      "date": "2026-12-03",
+      "mod": "OutpostEvents",
+      "en": "New event: an ambushed military convoy — the lead vehicle burns on the road, 1–3 military crates by the roadside, infected soldiers guard the wreck. Loot moved to its own file: modded items and loot amounts are easy to tune to the server's economy. The radio intercept look can be styled to match the server. Train cars and vehicles no longer clip into each other or into trees.",
+      "ru": "Новое событие: засада на военную колонну — горящая головная техника на дороге, 1–3 военных ящика у обочины, охрана из заражённых солдат. Лут вынесен в отдельный файл: модовые предметы и количество лута легко подогнать под экономику сервера. Оформление радиоперехвата можно настроить под стиль сервера. Вагоны и техника больше не налезают друг на друга и на деревья."
     }
   ]
 }

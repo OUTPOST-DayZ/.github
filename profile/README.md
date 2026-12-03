@@ -26,6 +26,7 @@
 
 **Recent changes**
 
+- `2026-12-03` **OutpostEvents** — New event: an ambushed military convoy — the lead vehicle burns on the road, 1–3 military crates by the roadside, infected soldiers guard the wreck. Loot moved to its own file: modded items and loot amounts are easy to tune to the server's economy. The radio intercept look can be styled to match the server. Train cars and vehicles no longer clip into each other or into trees.
 - `2026-12-03` **OutpostEvents** — Two new train crash variants: a military train with armoured vehicles and ammo crates, and a construction train with planks, nails, barrels and chests
 - `2026-12-03` **OutpostEvents** — Wreckage and train cars now settle onto slopes and embankments instead of hanging in the air; announcement texts no longer break phrases across lines.
 - `2026-12-03` **OutpostEvents** — Advance warnings: the plane crash and airdrop are announced 5 minutes ahead, the horde 10 minutes ahead. New event: a freight train derails on a real railway — burning wagons, spilled cargo and a crate.
@@ -64,6 +65,7 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 **Последние изменения**
 
+- `2026-12-03` **OutpostEvents** — Новое событие: засада на военную колонну — горящая головная техника на дороге, 1–3 военных ящика у обочины, охрана из заражённых солдат. Лут вынесен в отдельный файл: модовые предметы и количество лута легко подогнать под экономику сервера. Оформление радиоперехвата можно настроить под стиль сервера. Вагоны и техника больше не налезают друг на друга и на деревья.
 - `2026-12-03` **OutpostEvents** — Два новых вида крушения поезда: воинский эшелон с бронетехникой и ящиками патронов и состав со стройматериалами — доски, гвозди, бочки и сундуки
 - `2026-12-03` **OutpostEvents** — Обломки и вагоны теперь ложатся на склоны и насыпи, а не висят в воздухе; тексты объявлений больше не разрывают фразы при переносе.
 - `2026-12-03` **OutpostEvents** — Предупреждения заранее: о крушении самолёта и аирдропе — за 5 минут, об орде — за 10. Новое событие: крушение товарного поезда на настоящей железной дороге — горящие вагоны, рассыпанный груз и ящик.
