@@ -62,6 +62,12 @@
       "mod": "OutpostEvents",
       "en": "The helicopter now crashes in plain sight: it comes in trailing smoke, spins out of control and explodes on impact. The plane crash site got a belly-landed hull with scattered, partly burning cargo.",
       "ru": "Вертолёт теперь падает на глазах: заходит с дымом, теряет управление, крутится и взрывается при ударе. На месте крушения самолёта корпус лежит на брюхе, вокруг разбросан груз, часть горит."
+    },
+    {
+      "date": "2026-12-03",
+      "mod": "OutpostEvents",
+      "en": "Trains are now seen moving: a train comes in along the railway and derails in front of the players, starting only where nobody can see it appear.",
+      "ru": "Поезд теперь виден в движении: состав приходит по рельсам и сходит с рельсов на глазах, а появляется только там, где его никто не видит."
     }
   ]
 }

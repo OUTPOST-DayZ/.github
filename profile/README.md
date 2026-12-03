@@ -26,6 +26,7 @@
 
 **Recent changes**
 
+- `2026-12-03` **OutpostEvents** — Trains are now seen moving: a train comes in along the railway and derails in front of the players, starting only where nobody can see it appear.
 - `2026-12-03` **OutpostEvents** — The helicopter now crashes in plain sight: it comes in trailing smoke, spins out of control and explodes on impact. The plane crash site got a belly-landed hull with scattered, partly burning cargo.
 - `2026-12-03` **OutpostEvents** — New event: an ambushed military convoy — the lead vehicle burns on the road, 1–3 military crates by the roadside, infected soldiers guard the wreck. Loot moved to its own file: modded items and loot amounts are easy to tune to the server's economy. The radio intercept look can be styled to match the server. Train cars and vehicles no longer clip into each other or into trees.
 - `2026-12-03` **OutpostEvents** — Two new train crash variants: a military train with armoured vehicles and ammo crates, and a construction train with planks, nails, barrels and chests
@@ -66,6 +67,7 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 **Последние изменения**
 
+- `2026-12-03` **OutpostEvents** — Поезд теперь виден в движении: состав приходит по рельсам и сходит с рельсов на глазах, а появляется только там, где его никто не видит.
 - `2026-12-03` **OutpostEvents** — Вертолёт теперь падает на глазах: заходит с дымом, теряет управление, крутится и взрывается при ударе. На месте крушения самолёта корпус лежит на брюхе, вокруг разбросан груз, часть горит.
 - `2026-12-03` **OutpostEvents** — Новое событие: засада на военную колонну — горящая головная техника на дороге, 1–3 военных ящика у обочины, охрана из заражённых солдат. Лут вынесен в отдельный файл: модовые предметы и количество лута легко подогнать под экономику сервера. Оформление радиоперехвата можно настроить под стиль сервера. Вагоны и техника больше не налезают друг на друга и на деревья.
 - `2026-12-03` **OutpostEvents** — Два новых вида крушения поезда: воинский эшелон с бронетехникой и ящиками патронов и состав со стройматериалами — доски, гвозди, бочки и сундуки
