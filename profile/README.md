@@ -26,6 +26,7 @@
 
 **Recent changes**
 
+- `2026-12-03` **OutpostEvents** — All six events now run end to end in an in-game test session: plane crash with mid-air explosions, airdrop, supply drop, heli crash site, horde and gas attack. Fixed two game crashes found during testing.
 - `2026-12-03` **OutpostEvents** — Development started: event scheduler, server config and loot tables; a cargo plane visibly dives and explodes on impact, airdrop crates fall with red smoke; crash sites, hordes with a reward crate and gas attacks.
 <!-- DEVLOG:EN:END -->
 
@@ -58,6 +59,7 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 **Последние изменения**
 
+- `2026-12-03` **OutpostEvents** — Все шесть событий проходят полный цикл в тестовой игровой сессии: крушение самолёта со взрывами в воздухе, аирдроп, ящик снабжения, место крушения вертолёта, орда и газовая атака. Исправлены два вылета игры, найденные при тестах.
 - `2026-12-03` **OutpostEvents** — Начата разработка: планировщик событий, серверный конфиг и таблицы лута; грузовой самолёт видно падает и взрывается при ударе, ящики аирдропа спускаются с красным дымом; места крушения, орды с наградой и газовые атаки.
 <!-- DEVLOG:RU:END -->
 
