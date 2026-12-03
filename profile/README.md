@@ -22,10 +22,11 @@
 
 | Mod | Status | What it is | Updated |
 |---|---|---|---|
-| [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Testing | Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks. | 2026-12-03 |
+| [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Testing | Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks. | 2026-12-04 |
 
 **Recent changes**
 
+- `2026-12-04` **OutpostEvents** — New events: an old ship breaks apart and runs aground — key-locked containers, boats and crates on the beach, infected crew; and a humanitarian convoy with food and medicine. A plane now flies over before an airdrop, cargo on flatcars rides with the train, and the train, plane and helicopter got sounds. Each event's frequency is configurable, spawn locations are set as points on the map, and announcements can be mirrored to Discord.
 - `2026-12-03` **OutpostEvents** — Trains are now seen moving: a train comes in along the railway and derails in front of the players, starting only where nobody can see it appear.
 - `2026-12-03` **OutpostEvents** — The helicopter now crashes in plain sight: it comes in trailing smoke, spins out of control and explodes on impact. The plane crash site got a belly-landed hull with scattered, partly burning cargo.
 - `2026-12-03` **OutpostEvents** — New event: an ambushed military convoy — the lead vehicle burns on the road, 1–3 military crates by the roadside, infected soldiers guard the wreck. Loot moved to its own file: modded items and loot amounts are easy to tune to the server's economy. The radio intercept look can be styled to match the server. Train cars and vehicles no longer clip into each other or into trees.
@@ -35,7 +36,6 @@
 - `2026-12-03` **OutpostEvents** — Event announcements styled as an intercepted radio transmission: the message types out on screen with a live bearing to the event.
 - `2026-12-03` **OutpostEvents** — In-game testing: start announcements now say where the event is ("Area: ~1.2 km north of Gvozdno"), the falling plane flies nose first. Mod page with all settings is on the wiki.
 - `2026-12-03` **OutpostEvents** — All six events now run end to end in an in-game test session: plane crash with mid-air explosions, airdrop, supply drop, heli crash site, horde and gas attack. Fixed two game crashes found during testing.
-- `2026-12-03` **OutpostEvents** — Development started: event scheduler, server config and loot tables; a cargo plane visibly dives and explodes on impact, airdrop crates fall with red smoke; crash sites, hordes with a reward crate and gas attacks.
 <!-- DEVLOG:EN:END -->
 
 ### How to get a mod
@@ -63,10 +63,11 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 | Мод | Статус | Что это | Обновлён |
 |---|---|---|---|
-| [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Тестирование | Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки. | 2026-12-03 |
+| [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Тестирование | Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки. | 2026-12-04 |
 
 **Последние изменения**
 
+- `2026-12-04` **OutpostEvents** — Новые события: старое судно разломилось и село на мель — на берегу контейнеры на ключ, лодки и ящики, заражённые из экипажа; и гуманитарный конвой с едой и медициной. Перед аирдропом пролетает самолёт, груз на платформах едет вместе с поездом, у поезда, самолёта и вертолёта появились звуки. Частота каждого события настраивается, места появления задаются точками на карте, объявления можно дублировать в Discord.
 - `2026-12-03` **OutpostEvents** — Поезд теперь виден в движении: состав приходит по рельсам и сходит с рельсов на глазах, а появляется только там, где его никто не видит.
 - `2026-12-03` **OutpostEvents** — Вертолёт теперь падает на глазах: заходит с дымом, теряет управление, крутится и взрывается при ударе. На месте крушения самолёта корпус лежит на брюхе, вокруг разбросан груз, часть горит.
 - `2026-12-03` **OutpostEvents** — Новое событие: засада на военную колонну — горящая головная техника на дороге, 1–3 военных ящика у обочины, охрана из заражённых солдат. Лут вынесен в отдельный файл: модовые предметы и количество лута легко подогнать под экономику сервера. Оформление радиоперехвата можно настроить под стиль сервера. Вагоны и техника больше не налезают друг на друга и на деревья.
@@ -76,7 +77,6 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 - `2026-12-03` **OutpostEvents** — Объявления о событиях в стиле радиоперехвата: сообщение печатается на экране, с живым пеленгом до события.
 - `2026-12-03` **OutpostEvents** — Тесты в игре: объявления о начале события говорят, где оно («Район: ~1.2 км к северу от Гвоздно»), падающий самолёт летит носом вперёд. Страница мода со всеми настройками — в вики.
 - `2026-12-03` **OutpostEvents** — Все шесть событий проходят полный цикл в тестовой игровой сессии: крушение самолёта со взрывами в воздухе, аирдроп, ящик снабжения, место крушения вертолёта, орда и газовая атака. Исправлены два вылета игры, найденные при тестах.
-- `2026-12-03` **OutpostEvents** — Начата разработка: планировщик событий, серверный конфиг и таблицы лута; грузовой самолёт видно падает и взрывается при ударе, ящики аирдропа спускаются с красным дымом; места крушения, орды с наградой и газовые атаки.
 <!-- DEVLOG:RU:END -->
 
 **Как купить:** выберите мод на **[outpostmods.com](https://outpostmods.com)**, оплатите **USDT или TON** из Кошелька в Telegram или любого TON-кошелька, без карт и регистрации. Ссылки на скачивание открываются сразу после подтверждения оплаты в блокчейне.
