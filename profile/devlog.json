@@ -80,6 +80,12 @@
       "mod": "OutpostEvents",
       "en": "Gas attack renamed to Chemical attack: it now strikes the towns where the map's own toxic zones fall",
       "ru": "Газовая атака стала «Химатакой» и бьёт по городам, куда падает обычная химзона карты"
+    },
+    {
+      "date": "2026-12-04",
+      "mod": "OutpostEvents",
+      "en": "Locked airdrop cargo with a countdown, radio-only announcements, crash-site notes that lead to buried stashes, rare legendary finds, loot and infected scaled to the players online, night signal flares and custom events for admins. The mod now comes in two parts: a light client part for players and a server-only part with the events.",
+      "ru": "Запертый груз аирдропа с отсчётом, объявления только по рации, записки на месте крушения с закопанными тайниками, редкие легендарные находки, лут и заражённые под онлайн, ночные сигнальные ракеты и свои события для админов. Мод теперь из двух частей: лёгкая клиентская для игроков и серверная с самими событиями."
     }
   ]
 }
