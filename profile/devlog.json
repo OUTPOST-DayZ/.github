@@ -6,6 +6,12 @@
       "about_ru": "Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки.",
       "updated": "2026-12-04",
       "wiki": "https://outpost-dayz.github.io/wiki/mods/outpostevents/"
+    },
+    "OutpostGroup": {
+      "status": "in-development",
+      "about_en": "Player groups: invites, teammate names over heads, teammates on the map and compass, group list with health, ping marker",
+      "about_ru": "Группы игроков: приглашения, ники тиммейтов над головой, тиммейты на карте и компасе, список группы с HP, пинг-метка",
+      "updated": "2026-12-04"
     }
   },
   "entries": [
@@ -86,6 +92,12 @@
       "mod": "OutpostEvents",
       "en": "Locked airdrop cargo with a countdown, radio-only announcements, crash-site notes that lead to buried stashes, rare legendary finds, loot and infected scaled to the players online, night signal flares and custom events for admins. The mod now comes in two parts: a light client part for players and a server-only part with the events.",
       "ru": "Запертый груз аирдропа с отсчётом, объявления только по рации, записки на месте крушения с закопанными тайниками, редкие легендарные находки, лут и заражённые под онлайн, ночные сигнальные ракеты и свои события для админов. Мод теперь из двух частей: лёгкая клиентская для игроков и серверная с самими событиями."
+    },
+    {
+      "date": "2026-12-04",
+      "mod": "OutpostGroup",
+      "en": "Development started",
+      "ru": "Начата разработка"
     }
   ]
 }
