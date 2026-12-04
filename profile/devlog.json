@@ -74,6 +74,12 @@
       "mod": "OutpostEvents",
       "en": "New events: an old ship breaks apart and runs aground — key-locked containers, boats and crates on the beach, infected crew; and a humanitarian convoy with food and medicine. A plane now flies over before an airdrop, cargo on flatcars rides with the train, and the train, plane and helicopter got sounds. Each event's frequency is configurable, spawn locations are set as points on the map, and announcements can be mirrored to Discord.",
       "ru": "Новые события: старое судно разломилось и село на мель — на берегу контейнеры на ключ, лодки и ящики, заражённые из экипажа; и гуманитарный конвой с едой и медициной. Перед аирдропом пролетает самолёт, груз на платформах едет вместе с поездом, у поезда, самолёта и вертолёта появились звуки. Частота каждого события настраивается, места появления задаются точками на карте, объявления можно дублировать в Discord."
+    },
+    {
+      "date": "2026-12-04",
+      "mod": "OutpostEvents",
+      "en": "Gas attack renamed to Chemical attack: it now strikes the towns where the map's own toxic zones fall",
+      "ru": "Газовая атака стала «Химатакой» и бьёт по городам, куда падает обычная химзона карты"
     }
   ]
 }
