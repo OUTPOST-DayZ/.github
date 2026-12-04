@@ -22,7 +22,7 @@
 
 | Mod | Status | What it is | Updated |
 |---|---|---|---|
-| **OutpostGroup** | 🚧 In development | Player groups: names and tags, ranks with permissions, invites with search, teammates on the map and compass, marks with icons, points and leaderboard, event log | 2026-12-04 |
+| **OutpostGroup** | 🚧 In development | Player groups: names and tags, leader/deputy/fighter roles, invites with search, teammates on the map and compass, marks with icons, five visual styles, points and leaderboard | 2026-12-04 |
 | [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Testing | Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks. | 2026-12-04 |
 <!-- DEVLOG:EN:END -->
 
@@ -51,7 +51,7 @@ Questions, custom work or a mod for your server: **[@DayZModpackBot](https://t.m
 
 | Мод | Статус | Что это | Обновлён |
 |---|---|---|---|
-| **OutpostGroup** | 🚧 В разработке | Группы игроков: название и тег, ранги с правами, приглашения с поиском, тиммейты на карте и компасе, метки с иконками, очки и рейтинг, журнал событий | 2026-12-04 |
+| **OutpostGroup** | 🚧 В разработке | Группы игроков: название и тег, роли лидер/зам/боец, приглашения с поиском, тиммейты на карте и компасе, метки с иконками, пять стилей оформления, очки и рейтинг | 2026-12-04 |
 | [**OutpostEvents**](https://outpost-dayz.github.io/wiki/mods/outpostevents/) | 🧪 Тестирование | Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки. | 2026-12-04 |
 <!-- DEVLOG:RU:END -->
 

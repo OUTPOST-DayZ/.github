@@ -9,8 +9,8 @@
     },
     "OutpostGroup": {
       "status": "in-development",
-      "about_en": "Player groups: names and tags, ranks with permissions, invites with search, teammates on the map and compass, marks with icons, points and leaderboard, event log",
-      "about_ru": "Группы игроков: название и тег, ранги с правами, приглашения с поиском, тиммейты на карте и компасе, метки с иконками, очки и рейтинг, журнал событий",
+      "about_en": "Player groups: names and tags, leader/deputy/fighter roles, invites with search, teammates on the map and compass, marks with icons, five visual styles, points and leaderboard",
+      "about_ru": "Группы игроков: название и тег, роли лидер/зам/боец, приглашения с поиском, тиммейты на карте и компасе, метки с иконками, пять стилей оформления, очки и рейтинг",
       "updated": "2026-12-04"
     }
   },
