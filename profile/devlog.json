@@ -80,12 +80,6 @@
       "mod": "OutpostEvents",
       "en": "Gas attack renamed to Chemical attack: it now strikes the towns where the map's own toxic zones fall",
       "ru": "Газовая атака стала «Химатакой» и бьёт по городам, куда падает обычная химзона карты"
-    },
-    {
-      "date": "2026-12-04",
-      "mod": "OutpostEvents",
-      "en": "Chemical attack: a wrecked decontamination post around the loot chest",
-      "ru": "Химатака: вокруг сундука с лутом — разбитый пост дезактивации"
     }
   ]
 }
