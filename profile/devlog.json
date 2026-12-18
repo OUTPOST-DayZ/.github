@@ -4,14 +4,48 @@
       "status": "testing",
       "about_en": "Dynamic world events: cargo plane crashes, airdrops, supply drops, heli crash sites, infected hordes and gas attacks.",
       "about_ru": "Динамические события на карте: крушения грузовых самолётов, аирдропы, ящики снабжения, места крушения вертолётов, орды заражённых и газовые атаки.",
-      "updated": "2026-12-04",
+      "updated": "2026-12-19",
       "wiki": "https://outpost-dayz.github.io/wiki/mods/outpostevents/"
     },
     "OutpostGroup": {
       "status": "in-development",
       "about_en": "Player groups: names and tags, leader/deputy/fighter roles, invites with search, teammates on the map and compass, marks with icons, five visual styles, points and leaderboard",
       "about_ru": "Группы игроков: название и тег, роли лидер/зам/боец, приглашения с поиском, тиммейты на карте и компасе, метки с иконками, пять стилей оформления, очки и рейтинг",
-      "updated": "2026-12-04"
+      "updated": "2026-12-19",
+      "wiki": "https://outpost-dayz.github.io/wiki/mods/outpostgroup/"
+    },
+    "FortCraft": {
+      "status": "in-development",
+      "about_en": "Palisade forts: walls, gates, towers, walkways and storage, raid-ready with locks.",
+      "about_ru": "Форты из частокола: стены, ворота, вышки, переходы и хранилища, с замками и рейдом.",
+      "updated": "2026-12-19",
+      "wiki": "https://outpost-dayz.github.io/wiki/mods/fortcraft/"
+    },
+    "CabinCraft": {
+      "status": "in-development",
+      "about_en": "Log cabins, watchtowers and garages built step by step, every door and hatch with its own lock.",
+      "about_ru": "Срубы, вышки и гаражи, которые строятся по шагам; у каждой двери и люка свой замок.",
+      "updated": "2026-12-19"
+    },
+    "HomeCraft": {
+      "status": "in-development",
+      "about_en": "Home comfort: plank furniture, a wardrobe, weapon racks, doors and windows for town houses, a grill and garden beds.",
+      "about_ru": "Уют в доме: мебель из досок, шкаф, оружейная стойка, двери и окна в городские дома, гриль и грядки.",
+      "updated": "2026-12-19",
+      "wiki": "https://outpost-dayz.github.io/wiki/mods/homecraft/"
+    },
+    "TapeDeck": {
+      "status": "in-development",
+      "about_en": "Cassettes and music: pocket players, boomboxes and car radios that everyone nearby can hear.",
+      "about_ru": "Кассеты и музыка: плееры, магнитофоны и магнитолы в машинах, которые слышно рядом.",
+      "updated": "2026-12-19",
+      "wiki": "https://outpost-dayz.github.io/wiki/mods/tapedeck/"
+    },
+    "ConvoyKit": {
+      "status": "in-development",
+      "about_en": "Armour plates for cars and trucks that stop bullets.",
+      "about_ru": "Бронелисты для машин и грузовиков, которые держат пули.",
+      "updated": "2026-12-19"
     }
   },
   "entries": []
